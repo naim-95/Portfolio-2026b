@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student Attendance Tracker Android application by Naim built in Java with Android Studio, ZXing QR/barcode scanning, REST APIs, and Google Sheets." />
+  <title>Academic Project | Student Attendance Tracker</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Code+Pro:wght@500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-engineering-grid font-sans text-slate-900 pt-16">
+
+  <nav aria-label="Primary" class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="inline-flex items-center gap-2 font-mono text-sm font-bold text-slate-800 hover:text-accent transition-colors">
+        <span>&larr;</span> Back to Portfolio
+      </a>
+      <span class="font-mono text-xs text-slate-500">Academic Project</span>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto my-10 px-4 sm:px-6">
+    <article class="bg-white border border-slate-200 rounded-2xl shadow-lg shadow-slate-900/5 p-6 sm:p-10">
+      <span class="inline-block font-mono text-xs font-bold uppercase tracking-wider text-accent bg-accent-soft border border-orange-200 px-3 py-1 rounded-full mb-3">
+        Academic Project Experience
+      </span>
+      <h1 class="font-mono text-2xl sm:text-3xl font-bold text-slate-900 mb-6">
+        Student Attendance Tracker
+      </h1>
+
+      <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 border border-slate-200 rounded-xl p-5 mb-8">
+        <div>
+          <dt class="font-mono text-xs font-bold uppercase text-slate-500">Institution</dt>
+          <dd class="text-sm font-semibold text-slate-900 mt-1">Universiti Malaysia Sabah (UMS)</dd>
+        </div>
+        <div>
+          <dt class="font-mono text-xs font-bold uppercase text-slate-500">Course</dt>
+          <dd class="text-sm font-semibold text-slate-900 mt-1">Mobile Applications Design</dd>
+        </div>
+        <div>
+          <dt class="font-mono text-xs font-bold uppercase text-slate-500">Duration</dt>
+          <dd class="text-sm font-semibold text-slate-900 mt-1">Sept 2021 – Jan 2022</dd>
+        </div>
+      </dl>
+
+      <h2 class="font-mono text-lg font-bold text-slate-900 mb-3">Project Highlights</h2>
+      <ul class="list-disc pl-5 space-y-2 text-slate-700 mb-8">
+        <li>Built the Student Attendance Tracker Android app in Java using Android Studio.</li>
+        <li>Developed authentication screens with RESTful API integration for secure registration/login.</li>
+        <li>Generated and scanned QR codes with ZXing and Camera APIs for in-app check-ins.</li>
+        <li>Implemented barcode scanning to launch a Google Form, with responses feeding into a date-specific Google Sheet.</li>
+      </ul>
+
+      <h2 class="font-mono text-lg font-bold text-slate-900 mb-3">Technologies Used</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-10">
+        <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-center text-sm font-semibold text-slate-800">Java</div>
+        <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-center text-sm font-semibold text-slate-800">Android Studio</div>
+        <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-center text-sm font-semibold text-slate-800">Google Forms</div>
+        <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-center text-sm font-semibold text-slate-800">Google Sheets</div>
+        <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-center text-sm font-semibold text-slate-800">RESTful API</div>
+      </div>
+
+      <h2 class="font-mono text-lg font-bold text-slate-900 mb-4">Demonstration</h2>
+      <figure class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50 p-3">
+        <div class="relative w-full aspect-video rounded-lg overflow-hidden bg-slate-900">
+          <iframe
+            src="https://www.youtube.com/embed/RLuqvsqggcE?si=XkYqz8_pU1COPNbf"
+            title="Student Attendance Tracker App Demonstration"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            class="w-full h-full border-0">
+          </iframe>
+        </div>
+        <figcaption class="mt-2.5 text-center text-xs font-mono text-slate-600">Figure 1: Student Attendance Tracker App Demonstration</figcaption>
+      </figure>
+      <p class="mt-4 text-sm text-slate-600">
+        Having trouble playing the video?
+        <a href="https://youtu.be/RLuqvsqggcE" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent hover:text-accent-hover underline underline-offset-2">
+          Watch directly on YouTube &rarr;
+        </a>
+      </p>
+    </article>
+  </main>
+
+  <footer class="py-8 px-4 text-center text-sm text-slate-500 font-medium">
+    &copy; 2026 Naim. All rights reserved. Built with HTML, Tailwind CSS &amp; JavaScript.
+  </footer>
+
+</body>
+</html>
